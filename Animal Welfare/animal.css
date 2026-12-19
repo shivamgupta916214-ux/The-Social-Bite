@@ -1,0 +1,477 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F7F5EB;
+    color: #333333;
+}
+/* ================= NAVBAR ================= */
+nav{
+    display:flex;
+    height: 80px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #244B36;
+    padding: 0 30px;
+    border-bottom: 1px solid #ddd;
+    
+}
+
+nav ul{
+    display:flex;
+    list-style: none;
+    gap:30px;
+}
+
+nav ul li a  {
+    text-decoration: none; 
+    color: #FFFFFF;
+    font-size: 20px;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover{
+    color: #E88B35;
+}
+
+.features{
+    font-size: 50%;
+}
+
+/* ================= LOGO ================= */
+.logo{
+    display:flex;
+    align-items: center;
+    gap:15px;
+    color:#FFFFFF;
+}
+.logo img{
+    width: 80px;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.logo h1{
+    font-size:26px;
+    font-weight: bold;
+
+}
+/* ================= BUTTONS ================= */
+.nav-btn{
+   display: flex;
+   gap: 12px;
+   align-items: center;
+   
+}
+
+.login-btn, .signup-btn{
+    padding: 8px 16px;
+    color: #FFFFFF;
+    background-color: #244B36;
+    border: 1px solid #FFFFFF;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.donate-btn{
+    padding: 8px 16px;
+    color: #FFFFFF;
+    background-color: #E88B35;
+    border: 1px solid #FFFFFF;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px; 
+    transition: 0.3s ease;
+}
+.login-btn:hover, .signup-btn:hover{
+    background-color: #E88B35;
+    border-color: #E88B35;
+}
+.donate-btn:hover{
+    background-color: #244B36;
+    border-color: #FFFFFF;
+}
+
+/* ================= video SECTION ================= */
+.video-section {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+.video-section {
+    width: 90%;
+    margin: 20px auto;
+}
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    /* right: 5%; */
+    width: 80%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    z-index: -1;
+}
+
+
+/* ================= HERO SECTION ================= */
+
+.hero {
+    background-color: #F7F5EB;
+    padding: 60px 50px;
+}
+
+/* Main Container */
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* Left Side Content */
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    color: #244B36;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #333333;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.hero-button {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-button button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Adopt Button */
+.hero-button button:first-child {
+    background-color: #244B36;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+}
+
+/* Donate Button */
+.hero-button button:last-child {
+    background-color: #E88B35;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+}
+
+/* Button Hover */
+.hero-button .button-1:hover {
+    background-color: #E88B35;
+    color: #FFFFFF;
+    opacity: 0.85;
+}
+.hero-button .button-2:hover {
+    background-color: #244B36;
+    color: #FFFFFF;
+    opacity: 0.85;
+}
+/* Right Side Image */
+.hero-img {
+    flex: 1;
+}
+
+.hero-img img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+}
+
+/* ================= About SECTION ================= */
+.about {
+    background-color: #F7F5EB;
+    padding: 60px 50px;
+}
+.about-container {
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+}
+.about-content {
+    flex: 1;
+}
+.about-content h1 {
+    font-size: 45px;
+    color: #244B36;
+    margin-bottom: 20px;
+}
+.about-content p{
+    font-size: 18px;
+    color: #333333;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+.about-content button {
+    background-color: #244B36;
+    color: #FFFFFF;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.about-content button:hover {
+    background-color: #E88B35;
+    color: #FFFFFF;
+    opacity: 0.85;
+}
+
+.about-img {
+    flex: 1;
+}
+.about-img img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+}
+
+
+
+
+.services {
+    width: 100%;
+    padding: 80px 4%;
+    background-color: #f8f6eb;
+}
+
+
+.services-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.services-heading h1 {
+    font-size: 45px;
+    color: #24543b;
+    margin-bottom: 20px;
+}
+
+.services-heading p {
+    font-size: 18px;
+    color: #555;
+}
+
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+.services-card {
+    flex: 1;
+    background-color: white;
+    text-align: center;
+    border: 1px solid #24543b;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.services-card:hover {
+    transform: translateY(-10px);
+}
+
+.services-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.service-icon {
+    width: 70px;
+    height: 70px;
+    background-color: #24543b;
+    color: white;
+    border: 5px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin: -35px auto 15px;
+    position: relative;
+}
+
+
+.services-card h3 {
+    font-size: 25px;
+    color: #24543b;
+    margin-bottom: 15px;
+}
+
+
+.services-card p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+    padding: 0 20px;
+}
+
+
+/*--- Media Queries for Responsiveness */
+@media (max-width: 768px) {
+
+    .service-container {
+        flex-direction: column;
+    }
+
+    .services-card {
+        width: 100%;
+    }
+
+    .services-heading h2 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* Adoption Section */
+.adoption {
+    width: 100%;
+    padding: 80px 4%;
+    background-color: #f8f6eb;
+}
+
+
+.adoption-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.adoption-heading h1 {
+    font-size: 45px;
+    color: #24543b;
+    margin-bottom: 15px;
+}
+
+.adoption-heading p {
+    font-size: 18px;
+    color: #555;
+}
+
+
+.adoption-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+.pet-card {
+    flex: 1;
+    background-color: white;
+    text-align: center;
+    border: 1px solid #24543b;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.pet-card:hover {
+    transform: translateY(-8px);
+}
+
+
+.pet-card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+.pet-card h3 {
+    font-size: 28px;
+    color: #24543b;
+    margin: 20px 0 12px;
+}
+
+
+.pet-card .pet-info {
+    color: #24543b;
+    font-weight: bold;
+}
+
+
+.pet-card p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+    padding: 0 18px;
+}
+
+
+.adopt-btn {
+    padding: 13px 30px;
+    background-color: #24543b;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.adopt-btn:hover {
+    background-color: #e67e22;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .adoption-container {
+        flex-direction: column;
+    }
+
+    .pet-card {
+        width: 100%;
+    }
+
+    .adoption-heading h1 {
+        font-size: 32px;
+    }
+}
