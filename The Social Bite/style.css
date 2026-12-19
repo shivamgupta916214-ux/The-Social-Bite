@@ -136,6 +136,17 @@ nav ul li a:hover{
     position: relative;
 } 
 
+.cart-total {
+    background-color: #e67e22;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+}
+
 /* ================= ABOUT SECTION ================= */
 
 .about{
@@ -188,6 +199,8 @@ nav ul li a:hover{
     gap: 60px;
     margin-top: 30px;
     margin-left: 230px;
+   
+    
 }
 .about-social a{
     color:#ddd;
