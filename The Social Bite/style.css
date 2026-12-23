@@ -645,3 +645,128 @@ html {
     position: relative;
     z-index: 1;
 }
+
+
+/* ================= LOGIN & REGISTER =================
+
+.auth-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.auth-box {
+    position: relative;
+    background: #181818;
+    border: 2px solid #e67e22;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(230, 126, 34, 0.3);
+}
+
+.auth-box h2 {
+    color: #e67e22;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.auth-box > p {
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: #e67e22;
+}
+
+.auth-input {
+    display: flex;
+    align-items: center;
+    border: 1px solid #555;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    padding: 0 12px;
+    background: #111;
+}
+
+.auth-input i {
+    color: #e67e22;
+    width: 25px;
+}
+
+.auth-input input {
+    width: 100%;
+    padding: 13px 8px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background: transparent;
+    color: white;
+}
+
+.auth-input input::placeholder {
+    color: #aaa;
+}
+
+.auth-input:focus-within {
+    border-color: #e67e22;
+}
+
+.auth-submit {
+    width: 100%;
+    padding: 13px;
+    background: #e67e22;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-submit:hover {
+    background: white;
+    color: black;
+}
+
+.auth-switch {
+    margin-top: 20px;
+    color: #ddd;
+    font-size: 14px;
+}
+
+.auth-switch a {
+    color: #e67e22;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .auth-box {
+        padding: 30px 20px;
+    }
+} */
